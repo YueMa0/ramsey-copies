@@ -69,6 +69,8 @@ All graphs are built from copies of a base graph G(q) with 2(q+1) points. The la
 | R(20,30) ≥ 46479 | 46478 | 1361 | 17 | one step from R(19,30) |
 | R(21,27) ≥ 38241 | 38240 | 1361 | 14 | one step from R(20,27) |
 
+Nine of these bounds are below other public values (as of 31 December 2026). W. Mitchell's record of 29 December 2026, *Lower bounds for 36 two-colour Ramsey numbers from determinant graphs* ([doi:10.5281/zenodo.25743273](https://doi.org/10.5281/zenodo.25743273)), gives R(19,25) ≥ 27931. With the [one-step rule](#one-step), its bounds for (16,25), (17,24) and (19,25) also give more than the table does for (16,26), (17,25), (17,26), (17,27), (18,25), (18,26), (19,24) and (19,26).
+
 The package also proves bounds for all larger numbers m of copies:
 
 - R(9, m+5) ≥ 124m + 1 for m ≥ 10
