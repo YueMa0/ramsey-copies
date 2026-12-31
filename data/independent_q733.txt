@@ -1,0 +1,13 @@
+# 12 pairwise unjoined points of G(733), used for the one-step rule: every line is x and the sign (+ or -) of a point.
+0 +
+2 +
+280 +
+287 +
+399 +
+405 +
+577 +
+598 +
+621 +
+683 +
+727 +
+inf -

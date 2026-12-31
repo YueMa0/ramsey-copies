@@ -1,0 +1,9 @@
+# 8 pairwise unjoined points of G(241), used for the one-step rule: every line is x and the sign (+ or -) of a point.
+0 +
+7 +
+206 +
+213 +
+220 +
+227 +
+234 +
+inf -

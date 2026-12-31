@@ -1,0 +1,312 @@
+/- q = 1361: pieces of the searches, part 52 of 100. -/
+import RamseyCopies.Q1361.Data
+
+namespace Copies.Q1361
+open Copies.Wheel
+
+theorem iso2_3_11 : (isolated 2 194).cut 11 680 11 [4] 234 51 = true := by decide +kernel
+theorem iso2_3_12 : (isolated 2 194).cut 11 680 11 [4] 285 61 = true := by decide +kernel
+theorem iso2_3_13 : (isolated 2 194).cut 11 680 11 [4] 346 84 = true := by decide +kernel
+theorem iso2_3_14 : (isolated 2 194).cut 11 680 11 [4] 430 211 = true := by decide +kernel
+theorem iso2_3_15 : (isolated 2 194).cut 11 680 11 [4] 641 39 = true := by decide +kernel
+theorem iso2_3_16 : (isolated 2 194).stop 11 680 12 [4] = true := by decide +kernel
+theorem iso2_3_17 : (isolated 2 194).cut 11 680 12 [] 5 1 = true := by decide +kernel
+theorem iso2_3_18 : (isolated 2 194).cut 11 680 11 [6] 0 12 = true := by decide +kernel
+theorem iso2_3_19 : (isolated 2 194).cut 11 680 11 [6] 12 17 = true := by decide +kernel
+theorem iso2_3_20 : (isolated 2 194).cut 11 680 11 [6] 29 6 = true := by decide +kernel
+theorem iso2_3_21 : (isolated 2 194).cut 11 680 11 [6] 35 15 = true := by decide +kernel
+theorem iso2_3_22 : (isolated 2 194).cut 11 680 11 [6] 50 24 = true := by decide +kernel
+theorem iso2_3_23 : (isolated 2 194).cut 11 680 11 [6] 74 15 = true := by decide +kernel
+theorem iso2_3_24 : (isolated 2 194).cut 11 680 11 [6] 89 3 = true := by decide +kernel
+theorem iso2_3_25 : (isolated 2 194).cut 11 680 11 [6] 92 14 = true := by decide +kernel
+theorem iso2_3_26 : (isolated 2 194).cut 11 680 11 [6] 106 14 = true := by decide +kernel
+theorem iso2_3_27 : (isolated 2 194).cut 11 680 11 [6] 120 45 = true := by decide +kernel
+theorem iso2_3_28 : (isolated 2 194).cut 11 680 11 [6] 165 14 = true := by decide +kernel
+theorem iso2_3_29 : (isolated 2 194).cut 11 680 11 [6] 179 11 = true := by decide +kernel
+theorem iso2_3_30 : (isolated 2 194).cut 11 680 11 [6] 190 43 = true := by decide +kernel
+theorem iso2_3_31 : (isolated 2 194).cut 11 680 11 [6] 233 57 = true := by decide +kernel
+theorem iso2_3_32 : (isolated 2 194).cut 11 680 11 [6] 290 51 = true := by decide +kernel
+theorem iso2_3_33 : (isolated 2 194).cut 11 680 11 [6] 341 49 = true := by decide +kernel
+theorem iso2_3_34 : (isolated 2 194).cut 11 680 11 [6] 390 100 = true := by decide +kernel
+theorem iso2_3_35 : (isolated 2 194).cut 11 680 11 [6] 490 190 = true := by decide +kernel
+theorem iso2_3_36 : (isolated 2 194).stop 11 680 12 [6] = true := by decide +kernel
+theorem iso2_3_37 : (isolated 2 194).cut 11 680 12 [] 7 3 = true := by decide +kernel
+theorem iso2_3_38 : (isolated 2 194).cut 11 680 11 [10] 0 15 = true := by decide +kernel
+theorem iso2_3_39 : (isolated 2 194).cut 11 680 11 [10] 15 20 = true := by decide +kernel
+theorem iso2_3_40 : (isolated 2 194).cut 11 680 11 [10] 35 15 = true := by decide +kernel
+theorem iso2_3_41 : (isolated 2 194).cut 11 680 11 [10] 50 31 = true := by decide +kernel
+theorem iso2_3_42 : (isolated 2 194).cut 11 680 11 [10] 81 7 = true := by decide +kernel
+theorem iso2_3_43 : (isolated 2 194).cut 11 680 11 [10] 88 36 = true := by decide +kernel
+theorem iso2_3_44 : (isolated 2 194).cut 11 680 11 [10] 124 41 = true := by decide +kernel
+theorem iso2_3_45 : (isolated 2 194).cut 11 680 11 [10] 165 17 = true := by decide +kernel
+theorem iso2_3_46 : (isolated 2 194).cut 11 680 11 [10] 182 14 = true := by decide +kernel
+theorem iso2_3_47 : (isolated 2 194).cut 11 680 11 [10] 196 62 = true := by decide +kernel
+theorem iso2_3_48 : (isolated 2 194).cut 11 680 11 [10] 258 27 = true := by decide +kernel
+theorem iso2_3_49 : (isolated 2 194).cut 11 680 11 [10] 285 60 = true := by decide +kernel
+theorem iso2_3_50 : (isolated 2 194).cut 11 680 11 [10] 345 85 = true := by decide +kernel
+theorem iso2_3_51 : (isolated 2 194).cut 11 680 11 [10] 430 143 = true := by decide +kernel
+theorem iso2_3_52 : (isolated 2 194).cut 11 680 11 [10] 573 107 = true := by decide +kernel
+theorem iso2_3_53 : (isolated 2 194).stop 11 680 12 [10] = true := by decide +kernel
+theorem iso2_3_54 : (isolated 2 194).cut 11 680 12 [] 11 1 = true := by decide +kernel
+theorem iso2_3_55 : (isolated 2 194).cut 11 680 11 [12] 0 38 = true := by decide +kernel
+theorem iso2_3_56 : (isolated 2 194).cut 11 680 11 [12] 38 45 = true := by decide +kernel
+theorem iso2_3_57 : (isolated 2 194).cut 11 680 11 [12] 83 7 = true := by decide +kernel
+theorem iso2_3_58 : (isolated 2 194).cut 11 680 11 [12] 90 30 = true := by decide +kernel
+theorem iso2_3_59 : (isolated 2 194).cut 11 680 11 [12] 120 43 = true := by decide +kernel
+theorem iso2_3_60 : (isolated 2 194).cut 11 680 11 [12] 163 65 = true := by decide +kernel
+theorem iso2_3_61 : (isolated 2 194).cut 11 680 11 [12] 228 54 = true := by decide +kernel
+theorem iso2_3_62 : (isolated 2 194).cut 11 680 11 [12] 282 19 = true := by decide +kernel
+theorem iso2_3_63 : (isolated 2 194).cut 11 680 11 [12] 301 107 = true := by decide +kernel
+theorem iso2_3_64 : (isolated 2 194).cut 11 680 11 [12] 408 24 = true := by decide +kernel
+theorem iso2_3_65 : (isolated 2 194).cut 11 680 11 [12] 432 109 = true := by decide +kernel
+theorem iso2_3_66 : (isolated 2 194).cut 11 680 11 [12] 541 139 = true := by decide +kernel
+theorem iso2_3_67 : (isolated 2 194).stop 11 680 12 [12] = true := by decide +kernel
+theorem iso2_3_68 : (isolated 2 194).cut 11 680 12 [] 13 1 = true := by decide +kernel
+theorem iso2_3_69 : (isolated 2 194).cut 11 680 11 [14] 0 38 = true := by decide +kernel
+theorem iso2_3_70 : (isolated 2 194).cut 11 680 11 [14] 38 51 = true := by decide +kernel
+theorem iso2_3_71 : (isolated 2 194).cut 11 680 11 [14] 89 15 = true := by decide +kernel
+theorem iso2_3_72 : (isolated 2 194).cut 11 680 11 [14] 104 9 = true := by decide +kernel
+theorem iso2_3_73 : (isolated 2 194).cut 11 680 11 [14] 113 56 = true := by decide +kernel
+theorem iso2_3_74 : (isolated 2 194).cut 11 680 11 [14] 169 35 = true := by decide +kernel
+theorem iso2_3_75 : (isolated 2 194).cut 11 680 11 [14] 204 58 = true := by decide +kernel
+theorem iso2_3_76 : (isolated 2 194).cut 11 680 11 [14] 262 31 = true := by decide +kernel
+theorem iso2_3_77 : (isolated 2 194).cut 11 680 11 [14] 293 35 = true := by decide +kernel
+theorem iso2_3_78 : (isolated 2 194).cut 11 680 11 [14] 328 82 = true := by decide +kernel
+theorem iso2_3_79 : (isolated 2 194).cut 11 680 11 [14] 410 54 = true := by decide +kernel
+theorem iso2_3_80 : (isolated 2 194).cut 11 680 11 [14] 464 96 = true := by decide +kernel
+theorem iso2_3_81 : (isolated 2 194).cut 11 680 11 [14] 560 120 = true := by decide +kernel
+theorem iso2_3_82 : (isolated 2 194).stop 11 680 12 [14] = true := by decide +kernel
+theorem iso2_3_83 : (isolated 2 194).cut 11 680 11 [15] 0 39 = true := by decide +kernel
+theorem iso2_3_84 : (isolated 2 194).cut 11 680 11 [15] 39 47 = true := by decide +kernel
+theorem iso2_3_85 : (isolated 2 194).cut 11 680 11 [15] 86 3 = true := by decide +kernel
+theorem iso2_3_86 : (isolated 2 194).cut 11 680 11 [15] 89 16 = true := by decide +kernel
+theorem iso2_3_87 : (isolated 2 194).cut 11 680 11 [15] 105 54 = true := by decide +kernel
+theorem iso2_3_88 : (isolated 2 194).cut 11 680 11 [15] 159 64 = true := by decide +kernel
+theorem iso2_3_89 : (isolated 2 194).cut 11 680 11 [15] 223 62 = true := by decide +kernel
+theorem iso2_3_90 : (isolated 2 194).cut 11 680 11 [15] 285 34 = true := by decide +kernel
+theorem iso2_3_91 : (isolated 2 194).cut 11 680 11 [15] 319 89 = true := by decide +kernel
+theorem iso2_3_92 : (isolated 2 194).cut 11 680 11 [15] 408 105 = true := by decide +kernel
+theorem iso2_3_93 : (isolated 2 194).cut 11 680 11 [15] 513 167 = true := by decide +kernel
+theorem iso2_3_94 : (isolated 2 194).stop 11 680 12 [15] = true := by decide +kernel
+theorem iso2_3_95 : (isolated 2 194).cut 11 680 12 [] 16 9 = true := by decide +kernel
+theorem iso2_3_96 : (isolated 2 194).cut 11 680 11 [25] 0 50 = true := by decide +kernel
+theorem iso2_3_97 : (isolated 2 194).cut 11 680 11 [25] 50 38 = true := by decide +kernel
+theorem iso2_3_98 : (isolated 2 194).cut 11 680 11 [25] 88 25 = true := by decide +kernel
+theorem iso2_3_99 : (isolated 2 194).cut 11 680 11 [25] 113 56 = true := by decide +kernel
+theorem iso2_3_100 : (isolated 2 194).cut 11 680 11 [25] 169 35 = true := by decide +kernel
+theorem iso2_3_101 : (isolated 2 194).cut 11 680 11 [25] 204 110 = true := by decide +kernel
+theorem iso2_3_102 : (isolated 2 194).cut 11 680 11 [25] 314 94 = true := by decide +kernel
+theorem iso2_3_103 : (isolated 2 194).cut 11 680 11 [25] 408 161 = true := by decide +kernel
+theorem iso2_3_104 : (isolated 2 194).cut 11 680 11 [25] 569 111 = true := by decide +kernel
+theorem iso2_3_105 : (isolated 2 194).stop 11 680 12 [25] = true := by decide +kernel
+theorem iso2_3_106 : (isolated 2 194).cut 11 680 12 [] 26 3 = true := by decide +kernel
+theorem iso2_3_107 : (isolated 2 194).cut 11 680 11 [29] 0 39 = true := by decide +kernel
+theorem iso2_3_108 : (isolated 2 194).cut 11 680 11 [29] 39 53 = true := by decide +kernel
+theorem iso2_3_109 : (isolated 2 194).cut 11 680 11 [29] 92 21 = true := by decide +kernel
+theorem iso2_3_110 : (isolated 2 194).cut 11 680 11 [29] 113 52 = true := by decide +kernel
+theorem iso2_3_111 : (isolated 2 194).cut 11 680 11 [29] 165 23 = true := by decide +kernel
+theorem iso2_3_112 : (isolated 2 194).cut 11 680 11 [29] 188 35 = true := by decide +kernel
+theorem iso2_3_113 : (isolated 2 194).cut 11 680 11 [29] 223 76 = true := by decide +kernel
+theorem iso2_3_114 : (isolated 2 194).cut 11 680 11 [29] 299 68 = true := by decide +kernel
+theorem iso2_3_115 : (isolated 2 194).cut 11 680 11 [29] 367 54 = true := by decide +kernel
+theorem iso2_3_116 : (isolated 2 194).cut 11 680 11 [29] 421 163 = true := by decide +kernel
+theorem iso2_3_117 : (isolated 2 194).cut 11 680 11 [29] 584 96 = true := by decide +kernel
+theorem iso2_3_118 : (isolated 2 194).stop 11 680 12 [29] = true := by decide +kernel
+theorem iso2_3_119 : (isolated 2 194).cut 11 680 12 [] 30 1 = true := by decide +kernel
+theorem iso2_3_120 : (isolated 2 194).cut 11 680 11 [31] 0 38 = true := by decide +kernel
+theorem iso2_3_121 : (isolated 2 194).cut 11 680 11 [31] 38 32 = true := by decide +kernel
+theorem iso2_3_122 : (isolated 2 194).cut 11 680 11 [31] 70 11 = true := by decide +kernel
+theorem iso2_3_123 : (isolated 2 194).cut 11 680 11 [31] 81 2 = true := by decide +kernel
+theorem iso2_3_124 : (isolated 2 194).cut 11 680 11 [31] 83 9 = true := by decide +kernel
+theorem iso2_3_125 : (isolated 2 194).cut 11 680 11 [31] 92 12 = true := by decide +kernel
+theorem iso2_3_126 : (isolated 2 194).cut 11 680 11 [31] 104 2 = true := by decide +kernel
+theorem iso2_3_127 : (isolated 2 194).cut 11 680 11 [31] 106 38 = true := by decide +kernel
+theorem iso2_3_128 : (isolated 2 194).cut 11 680 11 [31] 144 12 = true := by decide +kernel
+theorem iso2_3_129 : (isolated 2 194).cut 11 680 11 [31] 156 13 = true := by decide +kernel
+theorem iso2_3_130 : (isolated 2 194).cut 11 680 11 [31] 169 21 = true := by decide +kernel
+theorem iso2_3_131 : (isolated 2 194).cut 11 680 11 [31] 190 29 = true := by decide +kernel
+theorem iso2_3_132 : (isolated 2 194).cut 11 680 11 [31] 219 66 = true := by decide +kernel
+theorem iso2_3_133 : (isolated 2 194).cut 11 680 11 [31] 285 34 = true := by decide +kernel
+theorem iso2_3_134 : (isolated 2 194).cut 11 680 11 [31] 319 40 = true := by decide +kernel
+theorem iso2_3_135 : (isolated 2 194).cut 11 680 11 [31] 359 61 = true := by decide +kernel
+theorem iso2_3_136 : (isolated 2 194).cut 11 680 11 [31] 420 32 = true := by decide +kernel
+theorem iso2_3_137 : (isolated 2 194).cut 11 680 11 [31] 452 228 = true := by decide +kernel
+theorem iso2_3_138 : (isolated 2 194).stop 11 680 12 [31] = true := by decide +kernel
+theorem iso2_3_139 : (isolated 2 194).cut 11 680 12 [] 32 3 = true := by decide +kernel
+theorem iso2_3_140 : (isolated 2 194).cut 11 680 11 [35] 0 70 = true := by decide +kernel
+theorem iso2_3_141 : (isolated 2 194).cut 11 680 11 [35] 70 16 = true := by decide +kernel
+theorem iso2_3_142 : (isolated 2 194).cut 11 680 11 [35] 86 19 = true := by decide +kernel
+theorem iso2_3_143 : (isolated 2 194).cut 11 680 11 [35] 105 19 = true := by decide +kernel
+theorem iso2_3_144 : (isolated 2 194).cut 11 680 11 [35] 124 35 = true := by decide +kernel
+theorem iso2_3_145 : (isolated 2 194).cut 11 680 11 [35] 159 23 = true := by decide +kernel
+theorem iso2_3_146 : (isolated 2 194).cut 11 680 11 [35] 182 37 = true := by decide +kernel
+theorem iso2_3_147 : (isolated 2 194).cut 11 680 11 [35] 219 43 = true := by decide +kernel
+theorem iso2_3_148 : (isolated 2 194).cut 11 680 11 [35] 262 28 = true := by decide +kernel
+theorem iso2_3_149 : (isolated 2 194).cut 11 680 11 [35] 290 38 = true := by decide +kernel
+theorem iso2_3_150 : (isolated 2 194).cut 11 680 11 [35] 328 97 = true := by decide +kernel
+theorem iso2_3_151 : (isolated 2 194).cut 11 680 11 [35] 425 32 = true := by decide +kernel
+theorem iso2_3_152 : (isolated 2 194).cut 11 680 11 [35] 457 223 = true := by decide +kernel
+theorem iso2_3_153 : (isolated 2 194).stop 11 680 12 [35] = true := by decide +kernel
+theorem iso2_3_154 : (isolated 2 194).cut 11 680 12 [] 36 2 = true := by decide +kernel
+theorem iso2_3_155 : (isolated 2 194).cut 11 680 11 [38] 0 88 = true := by decide +kernel
+theorem iso2_3_156 : (isolated 2 194).cut 11 680 11 [38] 88 2 = true := by decide +kernel
+theorem iso2_3_157 : (isolated 2 194).cut 11 680 11 [38] 90 16 = true := by decide +kernel
+theorem iso2_3_158 : (isolated 2 194).cut 11 680 11 [38] 106 37 = true := by decide +kernel
+theorem iso2_3_159 : (isolated 2 194).cut 11 680 11 [38] 143 20 = true := by decide +kernel
+theorem iso2_3_160 : (isolated 2 194).cut 11 680 11 [38] 163 54 = true := by decide +kernel
+theorem iso2_3_161 : (isolated 2 194).cut 11 680 11 [38] 217 55 = true := by decide +kernel
+theorem iso2_3_162 : (isolated 2 194).cut 11 680 11 [38] 272 47 = true := by decide +kernel
+theorem iso2_3_163 : (isolated 2 194).cut 11 680 11 [38] 319 102 = true := by decide +kernel
+theorem iso2_3_164 : (isolated 2 194).cut 11 680 11 [38] 421 63 = true := by decide +kernel
+theorem iso2_3_165 : (isolated 2 194).cut 11 680 11 [38] 484 196 = true := by decide +kernel
+theorem iso2_3_166 : (isolated 2 194).stop 11 680 12 [38] = true := by decide +kernel
+theorem iso2_3_167 : (isolated 2 194).cut 11 680 11 [39] 0 70 = true := by decide +kernel
+theorem iso2_3_168 : (isolated 2 194).cut 11 680 11 [39] 70 13 = true := by decide +kernel
+theorem iso2_3_169 : (isolated 2 194).cut 11 680 11 [39] 83 19 = true := by decide +kernel
+theorem iso2_3_170 : (isolated 2 194).cut 11 680 11 [39] 102 42 = true := by decide +kernel
+theorem iso2_3_171 : (isolated 2 194).cut 11 680 11 [39] 144 35 = true := by decide +kernel
+theorem iso2_3_172 : (isolated 2 194).cut 11 680 11 [39] 179 44 = true := by decide +kernel
+theorem iso2_3_173 : (isolated 2 194).cut 11 680 11 [39] 223 70 = true := by decide +kernel
+theorem iso2_3_174 : (isolated 2 194).cut 11 680 11 [39] 293 52 = true := by decide +kernel
+theorem iso2_3_175 : (isolated 2 194).cut 11 680 11 [39] 345 119 = true := by decide +kernel
+theorem iso2_3_176 : (isolated 2 194).cut 11 680 11 [39] 464 216 = true := by decide +kernel
+theorem iso2_3_177 : (isolated 2 194).stop 11 680 12 [39] = true := by decide +kernel
+theorem iso2_3_178 : (isolated 2 194).cut 11 680 12 [] 40 10 = true := by decide +kernel
+theorem iso2_3_179 : (isolated 2 194).cut 11 680 11 [50] 0 81 = true := by decide +kernel
+theorem iso2_3_180 : (isolated 2 194).cut 11 680 11 [50] 81 8 = true := by decide +kernel
+theorem iso2_3_181 : (isolated 2 194).cut 11 680 11 [50] 89 22 = true := by decide +kernel
+theorem iso2_3_182 : (isolated 2 194).cut 11 680 11 [50] 111 13 = true := by decide +kernel
+theorem iso2_3_183 : (isolated 2 194).cut 11 680 11 [50] 124 39 = true := by decide +kernel
+theorem iso2_3_184 : (isolated 2 194).cut 11 680 11 [50] 163 49 = true := by decide +kernel
+theorem iso2_3_185 : (isolated 2 194).cut 11 680 11 [50] 212 20 = true := by decide +kernel
+theorem iso2_3_186 : (isolated 2 194).cut 11 680 11 [50] 232 30 = true := by decide +kernel
+theorem iso2_3_187 : (isolated 2 194).cut 11 680 11 [50] 262 103 = true := by decide +kernel
+theorem iso2_3_188 : (isolated 2 194).cut 11 680 11 [50] 365 135 = true := by decide +kernel
+theorem iso2_3_189 : (isolated 2 194).cut 11 680 11 [50] 500 180 = true := by decide +kernel
+theorem iso2_3_190 : (isolated 2 194).stop 11 680 12 [50] = true := by decide +kernel
+theorem iso2_3_191 : (isolated 2 194).cut 11 680 11 [51] 0 86 = true := by decide +kernel
+theorem iso2_3_192 : (isolated 2 194).cut 11 680 11 [51] 86 18 = true := by decide +kernel
+theorem iso2_3_193 : (isolated 2 194).cut 11 680 11 [51] 104 55 = true := by decide +kernel
+theorem iso2_3_194 : (isolated 2 194).cut 11 680 11 [51] 159 96 = true := by decide +kernel
+theorem iso2_3_195 : (isolated 2 194).cut 11 680 11 [51] 255 46 = true := by decide +kernel
+theorem iso2_3_196 : (isolated 2 194).cut 11 680 11 [51] 301 75 = true := by decide +kernel
+theorem iso2_3_197 : (isolated 2 194).cut 11 680 11 [51] 376 67 = true := by decide +kernel
+theorem iso2_3_198 : (isolated 2 194).cut 11 680 11 [51] 443 237 = true := by decide +kernel
+theorem iso2_3_199 : (isolated 2 194).stop 11 680 12 [51] = true := by decide +kernel
+theorem iso2_3_200 : (isolated 2 194).cut 11 680 12 [] 52 18 = true := by decide +kernel
+theorem iso2_3_201 : (isolated 2 194).cut 11 680 11 [70] 0 81 = true := by decide +kernel
+theorem iso2_3_202 : (isolated 2 194).cut 11 680 11 [70] 81 7 = true := by decide +kernel
+theorem iso2_3_203 : (isolated 2 194).cut 11 680 11 [70] 88 16 = true := by decide +kernel
+theorem iso2_3_204 : (isolated 2 194).cut 11 680 11 [70] 104 9 = true := by decide +kernel
+theorem iso2_3_205 : (isolated 2 194).cut 11 680 11 [70] 113 43 = true := by decide +kernel
+theorem iso2_3_206 : (isolated 2 194).cut 11 680 11 [70] 156 34 = true := by decide +kernel
+theorem iso2_3_207 : (isolated 2 194).cut 11 680 11 [70] 190 43 = true := by decide +kernel
+theorem iso2_3_208 : (isolated 2 194).cut 11 680 11 [70] 233 52 = true := by decide +kernel
+theorem iso2_3_209 : (isolated 2 194).cut 11 680 11 [70] 285 34 = true := by decide +kernel
+theorem iso2_3_210 : (isolated 2 194).cut 11 680 11 [70] 319 42 = true := by decide +kernel
+theorem iso2_3_211 : (isolated 2 194).cut 11 680 11 [70] 361 47 = true := by decide +kernel
+theorem iso2_3_212 : (isolated 2 194).cut 11 680 11 [70] 408 92 = true := by decide +kernel
+theorem iso2_3_213 : (isolated 2 194).cut 11 680 11 [70] 500 180 = true := by decide +kernel
+theorem iso2_3_214 : (isolated 2 194).stop 11 680 12 [70] = true := by decide +kernel
+theorem iso2_3_215 : (isolated 2 194).cut 11 680 12 [] 71 3 = true := by decide +kernel
+theorem iso2_3_216 : (isolated 2 194).cut 11 680 11 [74] 0 89 = true := by decide +kernel
+theorem iso2_3_217 : (isolated 2 194).cut 11 680 11 [74] 89 15 = true := by decide +kernel
+theorem iso2_3_218 : (isolated 2 194).cut 11 680 11 [74] 104 40 = true := by decide +kernel
+theorem iso2_3_219 : (isolated 2 194).cut 11 680 11 [74] 144 21 = true := by decide +kernel
+theorem iso2_3_220 : (isolated 2 194).cut 11 680 11 [74] 165 17 = true := by decide +kernel
+theorem iso2_3_221 : (isolated 2 194).cut 11 680 11 [74] 182 35 = true := by decide +kernel
+theorem iso2_3_222 : (isolated 2 194).cut 11 680 11 [74] 217 84 = true := by decide +kernel
+theorem iso2_3_223 : (isolated 2 194).cut 11 680 11 [74] 301 66 = true := by decide +kernel
+theorem iso2_3_224 : (isolated 2 194).cut 11 680 11 [74] 367 90 = true := by decide +kernel
+theorem iso2_3_225 : (isolated 2 194).cut 11 680 11 [74] 457 223 = true := by decide +kernel
+theorem iso2_3_226 : (isolated 2 194).stop 11 680 12 [74] = true := by decide +kernel
+theorem iso2_3_227 : (isolated 2 194).cut 11 680 12 [] 75 6 = true := by decide +kernel
+theorem iso2_3_228 : (isolated 2 194).cut 11 680 11 [81] 0 88 = true := by decide +kernel
+theorem iso2_3_229 : (isolated 2 194).cut 11 680 11 [81] 88 16 = true := by decide +kernel
+theorem iso2_3_230 : (isolated 2 194).cut 11 680 11 [81] 104 7 = true := by decide +kernel
+theorem iso2_3_231 : (isolated 2 194).cut 11 680 11 [81] 111 33 = true := by decide +kernel
+theorem iso2_3_232 : (isolated 2 194).cut 11 680 11 [81] 144 15 = true := by decide +kernel
+theorem iso2_3_233 : (isolated 2 194).cut 11 680 11 [81] 159 23 = true := by decide +kernel
+theorem iso2_3_234 : (isolated 2 194).cut 11 680 11 [81] 182 50 = true := by decide +kernel
+theorem iso2_3_235 : (isolated 2 194).cut 11 680 11 [81] 232 82 = true := by decide +kernel
+theorem iso2_3_236 : (isolated 2 194).cut 11 680 11 [81] 314 106 = true := by decide +kernel
+theorem iso2_3_237 : (isolated 2 194).cut 11 680 11 [81] 420 153 = true := by decide +kernel
+theorem iso2_3_238 : (isolated 2 194).cut 11 680 11 [81] 573 107 = true := by decide +kernel
+theorem iso2_3_239 : (isolated 2 194).stop 11 680 12 [81] = true := by decide +kernel
+theorem iso2_3_240 : (isolated 2 194).cut 11 680 12 [] 82 1 = true := by decide +kernel
+theorem iso2_3_241 : (isolated 2 194).cut 11 680 11 [83] 0 102 = true := by decide +kernel
+theorem iso2_3_242 : (isolated 2 194).cut 11 680 11 [83] 102 54 = true := by decide +kernel
+theorem iso2_3_243 : (isolated 2 194).cut 11 680 11 [83] 156 26 = true := by decide +kernel
+theorem iso2_3_244 : (isolated 2 194).cut 11 680 11 [83] 182 14 = true := by decide +kernel
+theorem iso2_3_245 : (isolated 2 194).cut 11 680 11 [83] 196 31 = true := by decide +kernel
+theorem iso2_3_246 : (isolated 2 194).cut 11 680 11 [83] 227 35 = true := by decide +kernel
+theorem iso2_3_247 : (isolated 2 194).cut 11 680 11 [83] 262 71 = true := by decide +kernel
+theorem iso2_3_248 : (isolated 2 194).cut 11 680 11 [83] 333 32 = true := by decide +kernel
+theorem iso2_3_249 : (isolated 2 194).cut 11 680 11 [83] 365 43 = true := by decide +kernel
+theorem iso2_3_250 : (isolated 2 194).cut 11 680 11 [83] 408 49 = true := by decide +kernel
+theorem iso2_3_251 : (isolated 2 194).cut 11 680 11 [83] 457 159 = true := by decide +kernel
+theorem iso2_3_252 : (isolated 2 194).cut 11 680 11 [83] 616 64 = true := by decide +kernel
+theorem iso2_3_253 : (isolated 2 194).stop 11 680 12 [83] = true := by decide +kernel
+theorem iso2_3_254 : (isolated 2 194).cut 11 680 12 [] 84 2 = true := by decide +kernel
+theorem iso2_3_255 : (isolated 2 194).cut 11 680 11 [86] 0 92 = true := by decide +kernel
+theorem iso2_3_256 : (isolated 2 194).cut 11 680 11 [86] 92 13 = true := by decide +kernel
+theorem iso2_3_257 : (isolated 2 194).cut 11 680 11 [86] 105 51 = true := by decide +kernel
+theorem iso2_3_258 : (isolated 2 194).cut 11 680 11 [86] 156 13 = true := by decide +kernel
+theorem iso2_3_259 : (isolated 2 194).cut 11 680 11 [86] 169 19 = true := by decide +kernel
+theorem iso2_3_260 : (isolated 2 194).cut 11 680 11 [86] 188 50 = true := by decide +kernel
+theorem iso2_3_261 : (isolated 2 194).cut 11 680 11 [86] 238 34 = true := by decide +kernel
+theorem iso2_3_262 : (isolated 2 194).cut 11 680 11 [86] 272 42 = true := by decide +kernel
+theorem iso2_3_263 : (isolated 2 194).cut 11 680 11 [86] 314 31 = true := by decide +kernel
+theorem iso2_3_264 : (isolated 2 194).cut 11 680 11 [86] 345 22 = true := by decide +kernel
+theorem iso2_3_265 : (isolated 2 194).cut 11 680 11 [86] 367 53 = true := by decide +kernel
+theorem iso2_3_266 : (isolated 2 194).cut 11 680 11 [86] 420 34 = true := by decide +kernel
+theorem iso2_3_267 : (isolated 2 194).cut 11 680 11 [86] 454 187 = true := by decide +kernel
+theorem iso2_3_268 : (isolated 2 194).cut 11 680 11 [86] 641 39 = true := by decide +kernel
+theorem iso2_3_269 : (isolated 2 194).stop 11 680 12 [86] = true := by decide +kernel
+theorem iso2_3_270 : (isolated 2 194).cut 11 680 12 [] 87 1 = true := by decide +kernel
+theorem iso2_3_271 : (isolated 2 194).cut 11 680 11 [88] 0 92 = true := by decide +kernel
+theorem iso2_3_272 : (isolated 2 194).cut 11 680 11 [88] 92 14 = true := by decide +kernel
+theorem iso2_3_273 : (isolated 2 194).cut 11 680 11 [88] 106 50 = true := by decide +kernel
+theorem iso2_3_274 : (isolated 2 194).cut 11 680 11 [88] 156 23 = true := by decide +kernel
+theorem iso2_3_275 : (isolated 2 194).cut 11 680 11 [88] 179 11 = true := by decide +kernel
+theorem iso2_3_276 : (isolated 2 194).cut 11 680 11 [88] 190 37 = true := by decide +kernel
+theorem iso2_3_277 : (isolated 2 194).cut 11 680 11 [88] 227 57 = true := by decide +kernel
+theorem iso2_3_278 : (isolated 2 194).cut 11 680 11 [88] 284 142 = true := by decide +kernel
+theorem iso2_3_279 : (isolated 2 194).cut 11 680 11 [88] 426 158 = true := by decide +kernel
+theorem iso2_3_280 : (isolated 2 194).cut 11 680 11 [88] 584 96 = true := by decide +kernel
+theorem iso2_3_281 : (isolated 2 194).stop 11 680 12 [88] = true := by decide +kernel
+theorem iso2_3_282 : (isolated 2 194).cut 11 680 11 [89] 0 113 = true := by decide +kernel
+theorem iso2_3_283 : (isolated 2 194).cut 11 680 11 [89] 113 50 = true := by decide +kernel
+theorem iso2_3_284 : (isolated 2 194).cut 11 680 11 [89] 163 25 = true := by decide +kernel
+theorem iso2_3_285 : (isolated 2 194).cut 11 680 11 [89] 188 35 = true := by decide +kernel
+theorem iso2_3_286 : (isolated 2 194).cut 11 680 11 [89] 223 5 = true := by decide +kernel
+theorem iso2_3_287 : (isolated 2 194).cut 11 680 11 [89] 228 34 = true := by decide +kernel
+theorem iso2_3_288 : (isolated 2 194).cut 11 680 11 [89] 262 57 = true := by decide +kernel
+theorem iso2_3_289 : (isolated 2 194).cut 11 680 11 [89] 319 55 = true := by decide +kernel
+theorem iso2_3_290 : (isolated 2 194).cut 11 680 11 [89] 374 43 = true := by decide +kernel
+theorem iso2_3_291 : (isolated 2 194).cut 11 680 11 [89] 417 51 = true := by decide +kernel
+theorem iso2_3_292 : (isolated 2 194).cut 11 680 11 [89] 468 212 = true := by decide +kernel
+theorem iso2_3_293 : (isolated 2 194).stop 11 680 12 [89] = true := by decide +kernel
+theorem iso2_3_294 : (isolated 2 194).cut 11 680 11 [90] 0 106 = true := by decide +kernel
+theorem iso2_3_295 : (isolated 2 194).cut 11 680 11 [90] 106 37 = true := by decide +kernel
+theorem iso2_3_296 : (isolated 2 194).cut 11 680 11 [90] 143 36 = true := by decide +kernel
+theorem iso2_3_297 : (isolated 2 194).cut 11 680 11 [90] 179 25 = true := by decide +kernel
+theorem iso2_3_298 : (isolated 2 194).cut 11 680 11 [90] 204 51 = true := by decide +kernel
+theorem iso2_3_299 : (isolated 2 194).cut 11 680 11 [90] 255 170 = true := by decide +kernel
+theorem iso2_3_300 : (isolated 2 194).cut 11 680 11 [90] 425 73 = true := by decide +kernel
+theorem iso2_3_301 : (isolated 2 194).cut 11 680 11 [90] 498 182 = true := by decide +kernel
+theorem iso2_3_302 : (isolated 2 194).stop 11 680 12 [90] = true := by decide +kernel
+theorem iso2_3_303 : (isolated 2 194).cut 11 680 12 [] 91 1 = true := by decide +kernel
+theorem iso2_3_304 : (isolated 2 194).cut 11 680 11 [92] 0 106 = true := by decide +kernel
+theorem iso2_3_305 : (isolated 2 194).cut 11 680 11 [92] 106 38 = true := by decide +kernel
+theorem iso2_3_306 : (isolated 2 194).cut 11 680 11 [92] 144 12 = true := by decide +kernel
+theorem iso2_3_307 : (isolated 2 194).cut 11 680 11 [92] 156 24 = true := by decide +kernel
+theorem iso2_3_308 : (isolated 2 194).cut 11 680 11 [92] 180 4 = true := by decide +kernel
+theorem iso2_3_309 : (isolated 2 194).cut 11 680 11 [92] 184 33 = true := by decide +kernel
+theorem iso2_3_310 : (isolated 2 194).cut 11 680 11 [92] 217 65 = true := by decide +kernel
+theorem iso2_3_311 : (isolated 2 194).cut 11 680 11 [92] 282 59 = true := by decide +kernel
+theorem iso2_3_312 : (isolated 2 194).cut 11 680 11 [92] 341 33 = true := by decide +kernel
+theorem iso2_3_313 : (isolated 2 194).cut 11 680 11 [92] 374 51 = true := by decide +kernel
+theorem iso2_3_314 : (isolated 2 194).cut 11 680 11 [92] 425 43 = true := by decide +kernel
+
+end Copies.Q1361

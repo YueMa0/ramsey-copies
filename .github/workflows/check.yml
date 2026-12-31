@@ -1,0 +1,27 @@
+name: Build the graphs
+
+on: [push, pull_request]
+
+permissions:
+  contents: read
+
+jobs:
+  graphs:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install numpy
+      - name: The data and all 58 constructions
+        run: python3 tools/graph.py --check
+      - name: One graph as a file
+        run: |
+          python3 tools/graph.py 9 13 graph.txt
+          test "$(wc -l < graph.txt)" -eq 974
+      - name: The other scripts can be read
+        run: |
+          python3 -m py_compile tools/*.py
+          sh -n verify.sh
